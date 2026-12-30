@@ -1,0 +1,30 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                    lnB   R-squared:                       0.712
+Model:                            OLS   Adj. R-squared:                  0.702
+Method:                 Least Squares   F-statistic:                     73.21
+Date:                Tue, 29 Dec 2026   Prob (F-statistic):           1.81e-45
+Time:                        19:47:37   Log-Likelihood:                -155.86
+No. Observations:                 185   AIC:                             325.7
+Df Residuals:                     178   BIC:                             348.3
+Df Model:                           6                                         
+Covariance Type:            nonrobust                                         
+======================================================================================================
+                                         coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------
+Intercept                              4.2946      0.402     10.677      0.000       3.501       5.088
+C(D, Treatment('CL'))[T.CM]            0.5183      0.131      3.951      0.000       0.259       0.777
+C(D, Treatment('CL'))[T.Other]         0.3368      0.339      0.995      0.321      -0.331       1.005
+C(D, Treatment('CL'))[T.PF]            0.5619      0.122      4.602      0.000       0.321       0.803
+C(A, Treatment('Cattle'))[T.Swine]    -1.6100      0.182     -8.835      0.000      -1.970      -1.250
+lnN                                    0.9529      0.047     20.411      0.000       0.861       1.045
+Codig                                  0.4380      0.122      3.587      0.000       0.197       0.679
+==============================================================================
+Omnibus:                      110.235   Durbin-Watson:                   1.674
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1283.402
+Skew:                           1.957   Prob(JB):                    2.05e-279
+Kurtosis:                      15.295   Cond. No.                         82.5
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

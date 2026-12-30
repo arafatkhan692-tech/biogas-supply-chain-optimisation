@@ -1,0 +1,105 @@
+{
+ "n_op": 429,
+ "n_sh": 97,
+ "status": {
+  "Operational": 343,
+  "Construction": 86
+ },
+ "n_states": 35,
+ "ptype": {
+  "Farm Scale": 391,
+  "Multiple Farm/Facility": 17,
+  "Centralized/Regional": 16,
+  "Research": 5
+ },
+ "biogas_cov": 186,
+ "elec_cov": 168,
+ "dairy_cov": 354,
+ "em_cov": 399,
+ "CA_clusters": 14,
+ "clusters": 20,
+ "CA_n": 140,
+ "dtype": {
+  "Covered Lagoon": 176,
+  "Complete Mix": 106,
+  "Mixed Plug Flow": 105,
+  "Horizontal Plug Flow": 14,
+  "Unknown or Unspecified": 12,
+  "Induced Blanket Reactor": 5,
+  "Anaerobic Sequencing Batch Reactor": 3,
+  "Fixed Film/Attached Media": 2,
+  "Plug Flow - Unspecified": 2,
+  "Primary digester tank with secondary covered lagoon": 1,
+  "Vertical Plug Flow": 1,
+  "Complete Mix Mini Digester": 1
+ },
+ "state_top": {
+  "CA": 140,
+  "WI": 43,
+  "NY": 38,
+  "PA": 30,
+  "NC": 15,
+  "VT": 14
+ },
+ "enduse": {
+  "CNG": 136,
+  "Cogeneration": 109,
+  "Electricity": 100,
+  "Pipeline Gas": 78,
+  "Boiler/Furnace fuel": 28,
+  "Flared Full-time": 12,
+  "Refrigeration": 1
+ },
+ "animal": {
+  "Dairy": 372,
+  "Swine": 49,
+  "Poultry": 10,
+  "Cattle": 9
+ },
+ "rng_share_CA": 0.8357142857142857,
+ "rng_share_nonCA": 0.3356401384083045,
+ "since2018": 189,
+ "CA_since2018": 123,
+ "reg": {
+  "n": 173,
+  "b0": 6.018797825015362,
+  "b1": 0.7810665579237738,
+  "R2": 0.720088678987287,
+  "se1": 0.0372397904618014,
+  "p": 3.761778908267862e-49,
+  "ci1": [
+   0.708076568618643,
+   0.8540565472289046
+  ]
+ },
+ "ratio50_share": 0.43352601156069365,
+ "ratio50_n": 75,
+ "ratio_median": 50.605,
+ "em_per_head_median": 8.891540898508799,
+ "em_per_head_iqr": [
+  4.5885956313448615,
+  9.383235362551577
+ ],
+ "CA_cluster_projects": 106,
+ "sh_life_median": 5.0,
+ "sh_life_cov": 86,
+ "sh_dtype": {
+  "Complete Mix": 31,
+  "Horizontal Plug Flow": 20,
+  "Covered Lagoon": 18,
+  "Mixed Plug Flow": 10
+ },
+ "sh_state": {
+  "CA": 18,
+  "NY": 11,
+  "VT": 10,
+  "WI": 9,
+  "IA": 5
+ },
+ "elec_share_op": 0.4662004662004662,
+ "elec_share_sh": 0.7938144329896907,
+ "rng_share_op": 0.4988344988344988,
+ "rng_share_sh": 0.061855670103092786,
+ "sh_dairy_median": 1000.0,
+ "op_dairy_median": 3000.0
+}
